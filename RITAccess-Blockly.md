@@ -1,5 +1,5 @@
 #Goals for blockly
-##Improve accessibility of the block editor.
+##Improve the accessibility of the block editor
 * Ensure the editor has a full, meaningful accessibility tree populated with information using the ARIA spec.
 * Add meaningful keyboard shortcuts and keyboard navigation so the editor can be used mouselessly.
 * Ensure elements are all voiced meaningfully when narrated
