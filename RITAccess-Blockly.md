@@ -23,5 +23,5 @@
 * Finish polishing blockly accessibility support, merge in upstream changes, potentially see if there's interest in a PR to add the a11y support into [google/blockly](https://github.com/google/blockly)
   * The goal being having something like [this](https://www.madewithcode.com/project/beats) be accessible.
 * Investigate how block editors like blockly integrate into [TouchDevelop](https://github.com/Microsoft/TouchDevelop) and possibly use it as a base for a fully accessible IDE/submit PRs to it until it _is_ a fully accessible IDE.
-  * Heck, just investigate TouchDevelop in general. It was released after we started this project, but it looks very promising.
+  * Heck, just investigate TouchDevelop in general. It was released after we started this project, but it looks very promising. TouchDevelop's beginner interface resembles a block interface but doesn't attempt any drag and drop shenanigans and may actually be even better than a block editor for those looking for an accessible experience. Thought right now it looks like the app entirely lacks a11y information.
 * Block-intellisense support - ie, user selects a connection and is presented with a list of things that can move there or be created there. TouchDevelop has built-in intellisense support for editors, maybe it could be utilized here?
