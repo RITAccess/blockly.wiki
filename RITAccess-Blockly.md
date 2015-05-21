@@ -1,14 +1,14 @@
 #Goals for blockly
 ##Improve the accessibility of the block editor
-* Ensure the editor has a full, meaningful accessibility tree populated with information using the ARIA spec.
+* Ensure the editor has a full, meaningful accessibility tree populated with information using the [ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) spec.
 * Add meaningful keyboard shortcuts and keyboard navigation so the editor can be used mouselessly.
 * Ensure elements are all voiced meaningfully when narrated
 
 
 ##What's been accomplished
 * The entire editor should be keyboard navigable with tab controls/default google closure library controls.
-  * This includes a bunch of context-menu based analogues for normal drag and drop actions
-* The accessibility tree should be fully populated with correct information to inform narrators.
+  * This includes a bunch of context-menu based analogues for mouse drag and drop actions
+* The accessibility tree should be fully populated with correct information to inform narrators, which should result in correct voicing.
 
 ##What should be done to call this 'good'
 * Test for bugs introduced by the changes
