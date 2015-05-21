@@ -1,0 +1,25 @@
+#Goals for blockly
+##Improve accessibility of the block editor.
+* Ensure the editor has a full, meaningful accessibility tree populated with information using the ARIA spec.
+* Add meaningful keyboard shortcuts and keyboard navigation so the editor can be used mouselessly.
+* Ensure elements are all voiced meaningfully when narrated
+
+
+##What's been accomplished
+* The entire editor should be keyboard navigable with tab controls/default google closure library controls.
+  * This includes a bunch of context-menu based analogues for normal drag and drop actions
+* The accessibility tree should be fully populated with correct information to inform narrators.
+
+##What should be done to call this 'good'
+* Test for bugs introduced by the changes
+  * Write an automated test suite for blockly and blockly a11y
+* Merge in upstream (regularly)
+* Correct the TODOs in the new code to allow for i18n
+* Refine the automatic mnemonic creator on the context menu to:
+  * Only use alphabetical characters
+  * Handle when it can't find any unused characters in the menu item by choosing the first free character, rather than not binding one
+
+##Future direction for our work block editors
+* Finish polishing blockly accessibility support, merge in upstream changes
+* Investigate how block editors like blockly integrate into [TouchDevelop](https://github.com/Microsoft/TouchDevelop) and possibly use it as a base for a fully accessible IDE
+* Block-intellisense support - ie, user selects a connection and is presented with a list of things that can move there or be created there. TouchDevelop has built-in intellisense support for non-block editors, maybe it could be utilized here?
