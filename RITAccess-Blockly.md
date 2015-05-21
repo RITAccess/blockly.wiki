@@ -20,6 +20,6 @@
   * Handle when it can't find any unused characters in the menu item by choosing the first free character, rather than not binding one
 
 ##Future direction for our work on block editors
-* Finish polishing blockly accessibility support, merge in upstream changes
+* Finish polishing blockly accessibility support, merge in upstream changes, potentially see if there's interest in a PR to add the a11y support into [google/blockly](https://github.com/google/blockly)
 * Investigate how block editors like blockly integrate into [TouchDevelop](https://github.com/Microsoft/TouchDevelop) and possibly use it as a base for a fully accessible IDE
 * Block-intellisense support - ie, user selects a connection and is presented with a list of things that can move there or be created there. TouchDevelop has built-in intellisense support for non-block editors, maybe it could be utilized here?
