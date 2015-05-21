@@ -14,7 +14,7 @@
 * Test for bugs introduced by the changes
   * Write an automated test suite for blockly and blockly a11y
 * Merge in upstream (regularly)
-* Correct the [TODOs](https://github.com/RITAccess/blockly/commit/1ab3a0b04e7e24383299d87736cd781ab650674c#diff-fd04c06f310c3ed628154e399e570c9cR143)(and here)[https://github.com/RITAccess/blockly/commit/1ab3a0b04e7e24383299d87736cd781ab650674c#diff-fd04c06f310c3ed628154e399e570c9cR153] in the new code to allow for i18n
+* Correct the [TODOs](https://github.com/RITAccess/blockly/commit/1ab3a0b04e7e24383299d87736cd781ab650674c#diff-fd04c06f310c3ed628154e399e570c9cR143) [and here](https://github.com/RITAccess/blockly/commit/1ab3a0b04e7e24383299d87736cd781ab650674c#diff-fd04c06f310c3ed628154e399e570c9cR153) in the new code to allow for i18n
 * Refine the [automatic mnemonic creator on the context menu](https://github.com/RITAccess/blockly/commit/7f7c8af1b5f07321f9735e513ffc981217326362) to:
   * Only use alphabetical characters
   * Handle when it can't find any unused characters in the menu item by choosing the first free character, rather than not binding one
