@@ -18,6 +18,6 @@ I suggest pulling the example into blockly while you're looking at the code, it'
 
 1. You'll notice that the first block has a type, an id, and an x and y coordinate.  Most importantly, notice nowhere else there are x and y coordinates; there will only be more if there are additional functions or regions of code.  Note that the id's increase by one for each element.  The block type defines that the block is a for_loop.
 2. As you head inside of blocks, you can find fields which have information, or values which contains blocks that contain information.  Some blocks additionally have statements, which contain blocks that do things.
-3. Go to the block with ID 11.  This is the set variables block within the for loop.  You'll notice that instead of there being a </block> at the end of the block there is a <next>.  This is used to establish connections, since selecting a higher block selects the blocks below it or within it.
-4. Follow through the statements until you reach a </next>.  This denotes the end of a series of calls.  You can see that this is where all of the </blocks> are as well.
+3. Go to the block with ID 11.  This is the set variables block within the for loop.  You'll notice that instead of there being a `</block>` at the end of the block there is a <next>.  This is used to establish connections, since selecting a higher block selects the blocks below it or within it.
+4. Follow through the statements until you reach a `</next>`.  This denotes the end of a series of calls.  You can see that this is where all of the `</blocks>` are as well.
 5. This continues all the way until the end of a piece of code.  We can use these tags to navigate through the system.
