@@ -1,8 +1,4 @@
 # Folders and Files
-## /blocks
-* variables.js - Everything needed to create and edit variable blocks.
-
-***
 
 ## /core
 * flyout.js  - Handles dragging blocks onto the screen.
@@ -12,4 +8,8 @@
 
 ***
 
+## /blocks
+There is one file for each of the categories of blocks, each is named accordingly except functions which is named procedures.js. 
+
+***
 
