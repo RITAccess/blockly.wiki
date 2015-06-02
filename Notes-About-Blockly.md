@@ -1,0 +1,1 @@
+* Blockly reads separate portions of code from top down when it exports to code.
