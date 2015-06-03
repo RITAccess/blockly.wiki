@@ -1,3 +1,5 @@
+[W3 Standards for developing ARIA](http://www.w3.org/TR/wai-aria-practices/#kbd_general_binding) ( Accessible Rich Internet Applications). These include standard screen reader keys and how to work with Aria to make things more accessible. This will probably be a good reference.
+
 Audio Things:
 Web Audio API: http://www.html5rocks.com/en/tutorials/webaudio/intro/
 
