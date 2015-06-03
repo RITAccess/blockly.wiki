@@ -60,3 +60,10 @@
 There is one file for each of the categories of blocks, each is named accordingly except functions which is named procedures.js. 
 
 ***
+
+## Aria
+
+Aria files can be found in the closure library/closure/goog/a11y/aria
+this is for some of the speech features.
+
+***
