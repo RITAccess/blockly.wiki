@@ -3,13 +3,13 @@
 ## List of the amount of fields and values in each block in order
 Note: It seems as if order does not matter, though if you have multiple of the same part (like multiple fields) then it does have some form of effect.  When order matters it's determined by value name (A B C)
 ### Logic
-* type "controls_if" value statement (per elseif mutation = value statement) (per else mutation = statement)
-* type "logic_compare" field value value
-* type "logic_operation" field value value
-* type "logic_negate" value
-* type "logic_boolean" field
+* type "controls_if" value="IF0" statement="DO0" (per elseif mutation = value="IF0" statement="DO1") (per else mutation = statement="ELSE")
+* type "logic_compare" field="OP" value="A" value="B"
+* type "logic_operation" field="OP" value="A" value="B"
+* type "logic_negate" value="BOOL"
+* type "logic_boolean" field="BOOL"
 * type "logic_null"
-* type "logic_ternary" value value value
+* type "logic_ternary" value="IF" value="THEN" value="ELSE"
 
 ### Math
 * type "math_number" field="NUM"
