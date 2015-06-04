@@ -26,3 +26,11 @@ Note: It seems as if order does not matter, though if you have multiple of the s
 * type "math_random_int" value="FROM" value="TO"
 * type "math_random_float"
 
+### Lists
+return to here later to deal with the mutators, these ones are a little more complex
+
+* type "lists_indexOf" field="END" value="VALUE" value="FIND"
+* type "lists_getIndex" field="GET" field="WHERE" value="VALUE" value="AT"
+* type "lists_setIndex" field="MODE" field="WHERE" value="LIST" value="AT" value ="TO"
+* type "lists_getSublist" field="WHERE1" field="WHERE2" value="LIST value="AT1" value="AT2"
+* type "lists_split" field="MODE" value="INPUT" value="DELIM"
