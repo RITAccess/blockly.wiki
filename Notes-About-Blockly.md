@@ -68,11 +68,11 @@ return to here later to deal with the mutators, these ones are a little more com
 
 ###Functions
 * type "procedures_defnoreturn" field="NAME" statement="STACK" values in stack are ARG0, ARG1, etc.
-    <mutation>
+    "<mutation>
       <arg name="x"></arg>
       <arg name="x"></arg>
-    </mutation>
+    </mutation>"
 * type "procedures_defreturn" field="NAME" statement="STACK" (if mutation statements="false" then no statement) value="RETURN"
-    <mutation statements="false">
+    "<mutation statements="false">
       <arg name="x"></arg>
-    </mutation>
+    </mutation>"
