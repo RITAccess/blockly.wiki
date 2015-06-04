@@ -28,9 +28,51 @@ Note: It seems as if order does not matter, though if you have multiple of the s
 
 ### Lists
 return to here later to deal with the mutators, these ones are a little more complex
-
+* type "lists_create_empty"
+* type "lists_create_with" (for each mutator it gives a value) value="ADD0" value="ADD1" value="ADD2" etc. (no mutators=no values)
+* type "lists_repeat" value="ITEM" value="NUM"
+* type "lists_length" value="VALUE"
+* type "lists_isEmpty" value="VALUE"
 * type "lists_indexOf" field="END" value="VALUE" value="FIND"
 * type "lists_getIndex" field="GET" field="WHERE" value="VALUE" value="AT"
 * type "lists_setIndex" field="MODE" field="WHERE" value="LIST" value="AT" value ="TO"
 * type "lists_getSublist" field="WHERE1" field="WHERE2" value="LIST value="AT1" value="AT2"
 * type "lists_split" field="MODE" value="INPUT" value="DELIM"
+
+###Loops
+* type "controls_repeat_ext" value="TIMES" statement="DO"
+* type "controls_whileUntil" field="MODE" value="BOOL" statement="DO"
+* type "controls_for" field="VAR" value="FROM" value="TO" value="BY" statement="DO"
+* type "controls_forEach" field="VAR" value="LIST" statement="DO"
+* type "controls_flow_statements" field="FLOW" 
+
+###Text
+* type "text" field="TEXT"
+* type "text_join" (for each mutator it gives a value) value="ADD0" value="ADD1" value="ADD2" etc. (no mutators=no values)
+* type "text_append" field="VAR" value="TEXT"
+* type "text_length" value="VALUE"
+* type "text_isEmpty" value="VALUE"
+* type "text_indexOf" field="END" value="VALUE" value="FIND"
+* type "text_charAt" (letter # and letter # from end: field="WHERE" value="VALUE" value="AT") (else: field="WHERE" value="VALUE")
+* type "text_getSubstring" field = "WHERE1" field = "WHERE2" value = "STRING" value = "AT1" value = "AT2" (if you aren't looking for # then take out a value (AT1 and AT2))
+* type "text_changeCase" field = "CASE" value="TEXT"
+* type "text_trim" field="MODE" value="TEXT"
+* type "text_print" value="TEXT"
+* type "text_prompt_ext" field="TYPE" value="TEXT"
+
+###Color
+* type "colour_picker" field="COLOUR"
+* type "colour_random"
+* type "colour_rgb" value="RED" value="GREEN" value="BLUE"
+* type "colour_blend" value="COLOUR1" value="COLOUR2" value="RATIO"
+
+###Functions
+* type "procedures_defnoreturn" field="NAME" statement="STACK" values in stack are ARG0, ARG1, etc.
+    <mutation>
+      <arg name="x"></arg>
+      <arg name="x"></arg>
+    </mutation>
+* type "procedures_defreturn" field="NAME" statement="STACK" (if mutation statements="false" then no statement) value="RETURN"
+    <mutation statements="false">
+      <arg name="x"></arg>
+    </mutation>
