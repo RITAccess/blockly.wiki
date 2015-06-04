@@ -12,15 +12,15 @@ Note: It seems as if order does not matter, though if you have multiple of the s
 * type "logic_ternary" value value value
 
 ### Math
-* type "math_number" field
-* type "math_arithmetic" field value value
-* type "math_single" field value
-* type "math_trig" field value
-* type "math_constant" field
-* type "math_number_property" field value (mutation divisor_input="true" = value)
-* type "math_change" field value
-* type "math_round" field value
-* type "math_on_list" field value
+* type "math_number" field="NUM"
+* type "math_arithmetic" field="OP" value="A" value="B"
+* type "math_single" field="OP" value="NUM"
+* type "math_trig" field="OP" value="NUM"
+* type "math_constant" field="CONSTANT"
+* type "math_number_property" field=PROPERTY value="NUMBER_TO_CHECK" (mutation divisor_input="true" = value="DIVISOR")
+* type "math_change" field="VAR" value="DELTA"
+* type "math_round" field="OP" value="NUM"
+* type "math_on_list" field="OP" value="LIST"
 * type "math_modulo" value="DIVIDEND" value="DIVISOR"
 * type "math_constrain" value="VALUE" value="LOW" value="HIGH"
 * type "math_random_int" value="FROM" value="TO"
