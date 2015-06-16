@@ -5,9 +5,9 @@ Web Audio API: http://www.html5rocks.com/en/tutorials/webaudio/intro/
 
 # General Things:
 
-6/3/15: We wiped the version of blockly that was being used and are starting over. The previous parts that were modified had bad documentation and created a few glitches so we decided to start from scratch since we want to create a custom navigation system anyways. 
+**6/3/15:** We wiped the version of blockly that was being used and are starting over. The previous parts that were modified had bad documentation and created a few glitches so we decided to start from scratch since we want to create a custom navigation system anyways. 
 
-6/3/15: From now on comments for edited code should be defined as follows:
+**6/3/15:** From now on comments for edited code should be defined as follows:
 
 //#region NNB_Title
 
@@ -15,4 +15,4 @@ code stuff
 
 //#endregion 
 
-6/16/15: Referred to when creating the comments section is Important Blocks. Important Blocks are any block that can stand on its own without being connected. Non-important blocks are the blocks which need to be connected and cannot stand on their own.
+**6/16/15:** Referred to when creating the comments section is Important Blocks. Important Blocks are any block that can stand on its own without being connected. Non-important blocks are the blocks which need to be connected and cannot stand on their own.
