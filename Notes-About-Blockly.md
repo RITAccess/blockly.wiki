@@ -1,3 +1,10 @@
+##Blocky Supported Versions
+* IE 10+
+* Chrome
+* Firefox
+* Safari
+* Opera
+
 * Blockly reads separate portions of code from top down when it exports to code.
 
 ## List of the amount of fields and values in each block in order
