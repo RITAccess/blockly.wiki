@@ -15,4 +15,4 @@ Web Audio API: http://www.html5rocks.com/en/tutorials/webaudio/intro/
 
      //#endregion 
  
-**6/16/15:** Referred to when creating the comments section is Important Blocks. Important Blocks are any block that can stand on its own without being connected. Non-important blocks are the blocks which need to be connected and cannot stand on their own.
+**6/16/15:** Referred to when creating the comments section is Important Blocks. Important Blocks are any block that can stand on its own without being connected. Non-important blocks are the blocks which need to be connected to important blocks.
