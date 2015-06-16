@@ -9,10 +9,10 @@ Web Audio API: http://www.html5rocks.com/en/tutorials/webaudio/intro/
 
 **6/3/15:** From now on comments for edited code should be defined as follows:
 
-//#region NNB_Title
+     //#region NNB_Title
 
-code stuff
+     code stuff
 
-//#endregion 
-
+     //#endregion 
+ 
 **6/16/15:** Referred to when creating the comments section is Important Blocks. Important Blocks are any block that can stand on its own without being connected. Non-important blocks are the blocks which need to be connected and cannot stand on their own.
