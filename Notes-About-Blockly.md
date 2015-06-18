@@ -5,7 +5,9 @@
 * Safari
 * Opera
 
+##The order that Blockly reads blocks to export to code:
 * Blockly reads separate portions of code from top down when it exports to code.
+* After top to down blockly reads in the order left to right
 
 ## List of the amount of fields and values in each block in order
 Note: It seems as if order does not matter, though if you have multiple of the same part (like multiple fields) then it does have some form of effect.  When order matters it's determined by value name (A B C)
