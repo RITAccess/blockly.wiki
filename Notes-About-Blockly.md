@@ -5,7 +5,7 @@
 * Safari
 * Opera
 
-##The order that Blockly reads blocks to export to code:
+##Order that Blockly reads blocks:
 * Blockly reads separate portions of code from top down when it exports to code.
 * After top to down blockly reads in the order left to right
 
