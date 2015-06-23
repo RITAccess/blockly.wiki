@@ -1,0 +1,1 @@
+The info callout box will only be able to read up to 99 outer most containers, that is a lot of containers so we  don't currently support that many blocks with the info box.
