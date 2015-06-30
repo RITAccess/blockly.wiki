@@ -9,7 +9,7 @@ Enter: leaves editing a field and saves the field
 Escape: exit current field or menu  
 A: traverse out  
 C: add a comment to selected block  
-D: traverse in
+D: traverse in  
 G: jump to associated block or comment    
 R: jump to top of section  
 S: traverse down  
