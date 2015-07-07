@@ -1,7 +1,8 @@
 Alt Shift C: toggle collapse/expand  
 Alt Shift D: duplicate  
 Alt Shift E: toggle enable/disable  
-Alt Shift H: navigate to help page for selected block  
+Alt Shift H: navigate to help page for selected block
+Alt Shift I: toggle inline    
 Ctrl Y: redo  
 Ctrl Z: undo  
 Delete: delete a block  
