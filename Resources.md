@@ -2,5 +2,5 @@
 
 * Getting started with the [Google Closure library](https://developers.google.com/closure/library/docs/introduction)  
 
-* General Notes about Original Blockly
+* General [Notes about Original Blockly] 
 (https://translatewiki.net/wiki/Translating:Blockly)
