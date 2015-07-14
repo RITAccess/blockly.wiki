@@ -10,3 +10,6 @@ An introduction to the Google Closure library.
 
 [**Blockly Introduction**](https://translatewiki.net/wiki/Translating:Blockly)  
 General notes about the original Blockly.
+
+[**Screenreader/Browser Aria Compatibility**](http://www.powermapper.com/tests/screen-readers/aria/)  
+Chart displaying which screenreader/browser combinations work with certain WAI-Aria tags.
