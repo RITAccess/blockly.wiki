@@ -20,3 +20,5 @@ Web Audio API: http://www.html5rocks.com/en/tutorials/webaudio/intro/
 **7/1/15:** The Quick Reference Guide contains every block with detail about it. Each block in the Quick Reference Guide has an anchor tag around the header of the block name. The anchor tag is equivalent to the type of the block. They type is an attribute of the block in the XML.
 
 **7/7/15:** In block.js there is a function called getConnections. The description is "Returns all connections originating from this block.". May be helpful when trying to do connections by keypress.
+
+**7/14/15:** Block prefixes will handle up to 701 blocks nested or down after that the getAlphabetical no longer handles letters. 
