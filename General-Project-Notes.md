@@ -22,3 +22,5 @@ Web Audio API: http://www.html5rocks.com/en/tutorials/webaudio/intro/
 **7/7/15:** In block.js there is a function called getConnections. The description is "Returns all connections originating from this block.". May be helpful when trying to do connections by keypress.
 
 **7/14/15:** Block prefixes will handle up to 701 blocks nested or down after that the getAlphabetical no longer handles letters. 
+
+**7/15/15:** We are using the xml to put blocks from the toolbox to the workspace since the toolbox is very nested into the workspace and you cannot add blocks from the toolbox to the workspace without a mouse click. This way we can put blocks via the keyboard instead.
