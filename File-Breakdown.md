@@ -1,5 +1,18 @@
 # Folders and Files
 
+##/accessibleblockly
+* menu_nav.js - Handles navigating the menu using WASD,attaching readable strings to the blocks, and reading the menu blocks.
+* navigation.js - Navigating between the blocks in the workspace.
+* tree_view.js - Creates, navigates and displays comment/info boxes.
+* keystrokes.js - Handles key input.
+* in_block.js -  Allows the user to edit individual blocks.
+* accessibility.js - Used for opening and closing the flyout menu.
+
+##/tests
+* interface.html - The interface used for Accessible Blockly.
+* playground.html - The default Blockly interface.
+* /quick_reference - Help pages for all blocks in Blockly as well as a hotkey glossary.
+
 ## /core
 * block.js - The class resembling one block.
 * block_svg.js - Methods for graphically rendering a block as SVG. Handles snap to grid.
@@ -54,16 +67,11 @@
 * workspace_svg.js - Object representing a workspace rendered as SVG.
 * xml.js - XML reader and writer.
 
-***
 
 ## /blocks
 There is one file for each of the categories of blocks, each is named accordingly except functions which is named procedures.js. 
 
-***
 
-## Aria
+## closure/goog/a11y/aria
+Google's implementation of WAI-Aria functions 
 
-Aria files can be found in the closure library/closure/goog/a11y/aria
-this is for some of the speech features.
-
-***
