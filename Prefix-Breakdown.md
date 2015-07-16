@@ -14,10 +14,10 @@ The blocks that return have their connectors on the left side of the block. Thes
 ##Blocks Within:
 These are the blocks that are physically inside of another block. There are two naming possibilities for blocks that are within other blocks. A block directly within a block (VALUE within BLOCK) and a block within a block, that is directly within a block (aka a VALUE within VALUE within BLOCK).
 
-### VALUE within BLOCK - 
+**VALUE within BLOCK -** 
 These are named by the order that they are in from left to right. The outer block that is holding this value will have a prefix. So to get the prefix of the first block that is within the prefix will be the same as the parent but add and 'a' to the end. If there are 3 separate value blocks within this parent (like in the loop block 'count with i from...'), they would have the same prefix as their parent with and 'a', 'b', or 'c' added on to the end (respectively from left to right). 
 
-### VALUE within VALUE within BLOCK - 
+**VALUE within VALUE within BLOCK - **
 These are the blocks that are within the blocks that are within a parent block. See the example below (the if statement has 2 blocks that are VALUE within VALUE within BLOCK). The VALUE within the VALUE will take the prefix of the block it is within and start a new count (using letters) at the end. The below example explained, there is an if block named A1 and the condition reads item is less than zero. The if blocks prefix is A1. The comparison block is named A1a. The first block inside of the comparison block is A1aa and the second inside is A1ab. See below for clarification.
 
 
