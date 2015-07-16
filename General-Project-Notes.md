@@ -28,3 +28,5 @@ Web Audio API: http://www.html5rocks.com/en/tutorials/webaudio/intro/
 **7/16/15:** Each p tag in the right-hand comment box has an id equal to the id of the corresponding block. These are assigned in tree_view.js displayComments().
 
 **7/16/15:** There is a function Blockly.hideChaff() - this hides the flyout when called.
+
+**Prefixes:** For the first 26 function the first prefix is a letter based on how far down you are. If the blocks exceed 26 for non connected blocks it goes into double letters for ex. AA1. We use a period to show any block that is nested and add more periods for how deeply nested the block is ex. A1.1. If we go down the number increases us until the outter most block is changed. First block is A1.1 Second block is A1.2. Lastly if we have a value we get a lower case letter added to the end ex. A1.2.1a
