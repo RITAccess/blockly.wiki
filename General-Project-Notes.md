@@ -26,3 +26,5 @@ Web Audio API: http://www.html5rocks.com/en/tutorials/webaudio/intro/
 **7/15/15:** We are using the xml to put blocks from the toolbox to the workspace since the toolbox is very nested into the workspace and you cannot add blocks from the toolbox to the workspace without a mouse click. This way we can put blocks via the keyboard instead.
 
 **7/16/15:** Each p tag in the right-hand comment box has an id equal to the id of the corresponding block. These are assigned in tree_view.js displayComments().
+
+**7/16/15:** There is a function Blockly.hideChaff() - this hides the flyout when called.
