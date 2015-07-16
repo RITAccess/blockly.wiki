@@ -23,8 +23,6 @@
 
 **7/16/15:** There is a function Blockly.hideChaff() - this hides the flyout when called.
 
-**Prefixes:** For the first 26 function the first prefix is a letter based on how far down you are. If the blocks exceed 26 for non connected blocks it goes into double letters for ex. AA1. We use a period to show any block that is nested and add more periods for how deeply nested the block is ex. A1.1. If we go down the number increases us until the outter most block is changed. First block is A1.1 Second block is A1.2. Lastly if we have a value we get a lower case letter added to the end ex. A1.2.1a
-
 **About Reading the Menu**  
      The default strings for each block in Blockly are stored in messages.js however, each block is formed by a concatenation of several different strings and there was no reasonable way to procedurally combine the strings for each block. That is where the blockToString() function comes in, it contains a switch statement that takes the blocks type and returns the string for that block.
      The readToolbox() function is called after menu_navDown() or menu_navUp() is called to read the block. It calls blockToString() and updates an invisible Div <blockReader> on the page that has an aria _assertive_ attribute attached. It then puts the _aria-labelledby_ attribute on the category and has it labelled by the div. On change, the label of the category will be changed by the _assertive_ attribute which causes the block to be read immediately.
