@@ -13,3 +13,9 @@ General notes about the original Blockly.
 
 [**Screenreader/Browser Aria Compatibility**](http://www.powermapper.com/tests/screen-readers/aria/)  
 Chart displaying which screenreader/browser combinations work with certain WAI-Aria tags.
+
+[**Web Audio API**]( http://www.html5rocks.com/en/tutorials/webaudio/intro/)   
+Information about programming audio.
+
+[**W3 Standards for developing ARIA**](http://www.w3.org/TR/wai-aria-practices/#kbd_general_binding)  
+Information on all WAI-Aria attributes, how and when they should be used.
