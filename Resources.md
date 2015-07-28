@@ -1,3 +1,6 @@
+[**Google Groups Blockly**](https://groups.google.com/forum/#!forum/blockly)  
+Forum for everyone in the world who is working on Blockly. Blockly creator Neil Fraser even answers questions here!
+
 [**Mozilla Developer Network**](https://developer.mozilla.org/enUS/docs/Web/Accessibility/An_overview_of_accessible_web_applications_and_widgets)  
 Detailed WAI-Aria information and examples.
 
