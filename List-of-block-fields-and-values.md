@@ -1,16 +1,7 @@
-##Blocky Supported Versions
-* IE 10+
-* Chrome
-* Firefox
-* Safari
-* Opera
+## This is a list of the amount of fields and values in each block in order
 
-##Order that Blockly reads blocks
-* Blockly reads separate portions of code from top down when it exports to code.
-* After top to down blockly reads in the order left to right
-
-## List of the amount of fields and values in each block in order
 Note: It seems as if order does not matter, though if you have multiple of the same part (like multiple fields) then it does have some form of effect.  When order matters it's determined by value name (A B C)
+
 ### Logic
 * type "controls_if" value="IF0" statement="DO0" (per elseif mutation = value="IF0" statement="DO1") (per else mutation = statement="ELSE")
 * type "logic_compare" field="OP" value="A" value="B"
