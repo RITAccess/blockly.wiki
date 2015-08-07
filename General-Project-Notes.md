@@ -15,6 +15,8 @@
 
 **8/3/15:** In order to detect whenever a new block is added into the scene by us, so that we can grab that block as soon as its created, we create it with a comment attached.  This comment is "`4*K".  (the first symbol is the grave key).  We feel that it is unlikely a user would ever leave this specific comment on a block, so it's safe to use, since using this to tag the block as it enters the scene is the easiest way to immediately find it.  The tag is removed as soon as it is found.
 
+**8/7/2015** As of right now to add blocks to the scene you can select a menu block and hit F to add it to coordinates 0,0 but once a block is on the scene you select it with E hit A or D to select your connection then hit C to save it. Hit E then E again to bypass a bug then you open the menu and select a compatible block and hit G it will connect those blocks.
+
 **About Reading the Menu**  
      The default strings for each block in Blockly are stored in messages.js however, each block is formed by a concatenation of several different strings and there was no reasonable way to procedurally combine the strings for each block. That is where the blockToString() function comes in, it contains a switch statement that takes the blocks type and returns the string for that block.
      The readToolbox() function is called after menu_navDown() or menu_navUp() is called to read the block. It calls blockToString() and updates an invisible Div <blockReader> on the page that has an aria _assertive_ attribute attached. It then puts the _aria-labelledby_ attribute on the category and has it labelled by the div. On change, the label of the category will be changed by the _assertive_ attribute which causes the block to be read immediately.
