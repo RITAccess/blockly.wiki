@@ -1,5 +1,3 @@
-#Blockly
-
 #Goals
 ##Improve the accessibility of the block editor
 * Ensure the editor has a full, meaningful accessibility tree populated with information using the [ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) spec.
