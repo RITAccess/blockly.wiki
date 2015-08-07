@@ -1,4 +1,4 @@
-In the case that we need to navigate through an XML file in order to create our own navigation system, it's important to understand how Blockly exports to XML files.  The following explains how to interpret the XML file.
+The following explains how to interpret the XML file.
 
 ## Terminology
 I suggest you go through the https://developers.google.com/blockly/custom-blocks/block-factory tutorial and mess around with the block editor a little bit, as it gives you some good insight on why these things are named what they are.
