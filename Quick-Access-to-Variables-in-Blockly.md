@@ -25,3 +25,15 @@
     Output Type = 2   Connecting a block to the left of the current block
     Next Type = 3     Connecting a block to the one below it below the current block 
     Previous Type = 4 Connecting to a block above the current block
+
+## Accessing Connections
+    selectedNode = highlighted menu block
+    Type 1 = selectedNode.outputConnection
+    Type 2 = selectedNode.inputList[0].connection
+    Type 3 = var newBlock = Blockly.Accessibility.menu_nav.flyoutToWorkspace();
+             this.safeConnect(newBlock.previousConnection);
+    Type 4 = var newBlock = Blockly.Accessibility.menu_nav.flyoutToWorkspace();
+             this.safeConnect(newBlock.nextConnection);
+## To check the compatibility of blocks use their connection then use .check_[0]
+    if(toolboxChoices[i].outputConnection.check_[0] == this.storedConnection.check_[0])
+    ex. Boolean == Boolean
