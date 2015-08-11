@@ -22,4 +22,11 @@
 **About Reading the Menu**  
      The default strings for each block in Blockly are stored in messages.js however, each block is formed by a concatenation of several different strings and there was no reasonable way to procedurally combine the strings for each block. That is where the blockToString() function comes in, it contains a switch statement that takes the blocks type and returns the string for that block.
      The readToolbox() function is called after menu_navDown() or menu_navUp() is called to read the block. It calls blockToString() and updates an invisible Div <blockReader> on the page that has an aria _assertive_ attribute attached. It then puts the _aria-labelledby_ attribute on the category and has it labelled by the div. On change, the label of the category will be changed by the _assertive_ attribute which causes the block to be read immediately.
-     When blocks are added to the workspace the inputs can be edited audibly by altering the parts of the strings enclosed in '' that usually contain a letter 'A' or word 'variable'. 
+     When blocks are added to the workspace the inputs can be edited audibly by altering the parts of the strings enclosed in '' that usually contain a letter 'A' or word 'variable'.
+
+**8/11/15:**  Connecting block process updated:
+* Press 'e' to enter edit mode.
+* Navigate through the connections using 'a' and 'd'.
+* Press 'enter' to select the connection, this will also automatically set focus to the toolbox.
+* Select a block and press enter to connect it.
+note: Spacebar is now used to open and close the menu.
