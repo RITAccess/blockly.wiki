@@ -6,7 +6,7 @@ The majority of block reading is handled in speech.js. Default strings for each 
 **type** - The type of block selected.  
 **disabled** - Used during the process to connect blocks, it is a boolean representing if the block is disabled in the menu. If it is disabled the block reads "connection doesn't match" followed by the default block string.
 
-returns default string of the block
+**Returns** default string of the block
 ## }
 
 ## changeString(block, xmlDoc){
@@ -28,8 +28,17 @@ fieldValArr - Stores the values of all fields in blockArr.
 3. Replace instances of ' ' in the strings with the field values.  
 4. Combine each element of strArr into strArr[0] by replacing ( ) with the next string in the array.
   
-return newStr (strArr[0] with updated values)
+**Returns** newStr (strArr[0] with updated values).
 
 ## }
 
+## fieldNameChange(defaultName, blockType){
+
+Changes the letter representations of field values into words. (example: EQ = equals) 
+
+**defaultName** - Usually denoted as 2 - 4 capital letters in a field tag.  
+**blockType** - The type of block being updated. _This is currently only used for the text_charAt block so that it can be worded logically. This parameter most likely be replaced with a better solution._ 
+
+**Returns** the word equivalent of the default name in lowercase due to screenreaders sometimes reading capital letters individually.
+##}
 
