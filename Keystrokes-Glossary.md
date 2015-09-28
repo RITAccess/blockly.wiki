@@ -8,9 +8,12 @@ Enter | selects connections
 Escape| exit current field or menu  
 1-9   | quick jump to menu category
 W     | traverse up
-A     | traverse out  
+A     | traverse out
+      | (in edit mode) go to previous connection
 S     | traverse down  
 D     | traverse in 
+      | (in edit mode) go to next connection
+E     | enter edit mode where you can choose a connection
 C     | add a comment to selected block  
 G     | jump to associated block or comment    
 R     | jump to top of section 
