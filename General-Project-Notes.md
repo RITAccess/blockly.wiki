@@ -30,3 +30,10 @@
 * Press 'enter' to select the connection, this will also automatically set focus to the toolbox.
 * Select a block and press enter to connect it.
 note: Spacebar is now used to open and close the menu.
+
+**10/2/15:** Tree View:
+* We tried using closures tree view but it did not work for a dynamically
+* resizing array
+
+**11/3/15:**  Updated to newest Blockly:
+* Block id's were removed so we added a function that adds the id's back on the blocks
