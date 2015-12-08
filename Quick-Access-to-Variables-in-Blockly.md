@@ -16,7 +16,7 @@
 ## Get attributes of your block such as the ID
     return blockArr[index].getAttribute('id');  ex return: 17  
 
-## Check for a blocks children depending on the direction your checking
+## Check for a blocks children depending on the direction
     //The string comparison needs to be in all caps to check properly
     if(blockArr[index].childNodes[index2].nodeName == 'STATEMENT')
 
