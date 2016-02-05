@@ -12,6 +12,7 @@ A     | traverse out
       | (in edit mode) go to previous connection
 S     | traverse down  
 D     | traverse in 
+F     | traverse inline statements (e.g. [if [1] = [1]] this would select the 1 blocks)
       | (in edit mode) go to next connection
 E     | enter edit mode where you can choose a connection
 C     | add a comment to selected block  
