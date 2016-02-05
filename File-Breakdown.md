@@ -1,6 +1,7 @@
 # Folders and Files
 
 ##/accessibleblockly
+* speech.js - Handles everything that needs to be read by the screen reader.
 * menu_nav.js - Handles navigating the menu using WASD,attaching readable strings to the blocks, and reading the menu blocks.
 * navigation.js - Navigating between the blocks in the workspace.
 * tree_view.js - Creates, navigates and displays comment/info boxes.
@@ -69,7 +70,11 @@
 
 
 ## /blocks
-There is one file for each of the categories of blocks, each is named accordingly except functions which is named procedures.js. 
+* There is one file for each of the categories of blocks, each is named accordingly except functions which is named procedures.js. 
+* This is where the accessible mutators are made
+
+## /generators
+* python.js, javascript.js - translate each block into code in the respective language.
 
 
 ## closure/goog/a11y/aria
