@@ -1,4 +1,7 @@
 ## Overview
+This file contains everything necessary to read things with the screen reader. One of the most important features of this file is the Say('string to be read') function that will read out the given string immediately to the user. This function is primarily used for alerting and updating the user when needed.
+
+## How blocks are read
 The majority of block reading is handled in speech.js. Default strings for each block are stored in the method blockToString. Each string denotes potential inner blocks with ( ) and fields with ' '. Regex is used to replace these symbols with the appropriate content as the workspace changes. 
 
 ## blockToString(type, disabled){
