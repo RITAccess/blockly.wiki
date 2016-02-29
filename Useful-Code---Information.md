@@ -1,3 +1,16 @@
+## Get block and workspace information
+To return the block SVG which displays all of the information about the block:   
+`   console.log(Blockly.selected);`   
+   
+To access specific information to alter or reference:   
+`var test = Blockly.selected.type;`
+   
+To get information about the workspace:   
+`console.log(Blockly.mainWorkspace);`   
+Note that Blockly.mainWorkspace can be used to call useful functions found in ../core/workspace.js and ../core/workspace_svg.js
+
+
+
 ## Get all blocks in the workspace
     //Check if the workspace is empty
     if (!xmlDoc || !xmlDoc.getElementsByTagName('BLOCK')) {
