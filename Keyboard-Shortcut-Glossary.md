@@ -12,12 +12,13 @@ A     | traverse out
       | (in edit mode) go to previous connection
 S     | traverse down  
 D     | traverse in 
-F     | traverse inline statements (e.g. [if [1] = [1]] this would select the 1 blocks)
+F     | traverse forward into inline statements (e.g. [if [1] = [1]] this would select the 1 blocks)
       | (in edit mode) go to next connection
 E     | enter edit mode where you can choose a connection
-C     | add a comment to selected block  
-G     | jump to associated block or comment    
-R     | jump to top of section 
+C     | create a comment for selected block  
+J     | jump into workspace
+G     | go to associated block or comment    
+R     | return to top of section 
 Alt Shift C| toggle collapse/expand  
 Alt Shift D| toggle disable ("commenting out" blocks) 
 Alt Shift H| navigate to help page for selected block  
