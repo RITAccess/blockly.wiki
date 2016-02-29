@@ -2,10 +2,11 @@
 --------|-------------
 Tab   | Navigates through every item on the page
 Enter | selects connections
-      |adds blocks within the toolbox to the workspace.
+      |adds blocks within the toolbox to the workspace
       | leaves editing a field and saves the field  
       | opens and closes the flyout menu
 Escape| exit current field or menu  
+Arrows| navigate up and down through dropdown menus
 1-9   | quick jump to menu category
 W     | traverse up
 A     | traverse out
@@ -13,8 +14,8 @@ A     | traverse out
 S     | traverse down  
 D     | traverse in 
 F     | traverse forward into inline statements (e.g. [if [1] = [1]] this would select the 1 blocks)
-      | (in edit mode) go to next connection
 E     | enter edit mode where you can choose a connection
+      | edit selected text field or drop down menu
 C     | create a comment for selected block  
 J     | jump into workspace
 G     | go to associated block or comment    
