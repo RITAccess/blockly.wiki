@@ -8,11 +8,14 @@ Enter | selects connections
 Escape| exit current field or menu  
 Arrows| navigate up and down through dropdown menus
 1-9   | quick jump to menu category
-W     | traverse up
-A     | traverse out
+W     | traverse up to previous statement block
       | (in edit mode) go to previous connection
-S     | traverse down  
-D     | traverse in 
+A     | traverse out to parent block
+      | (in edit mode) go to previous connection
+S     | traverse down to next statement block
+      | (in edit mode) go to next connection
+D     | traverse into container blocks
+      | (in edit mode) go to next connection
 F     | traverse forward into inline statements (e.g. [if [1] = [1]] this would select the 1 blocks)
 E     | enter edit mode where you can choose a connection
       | edit selected text field or drop down menu
