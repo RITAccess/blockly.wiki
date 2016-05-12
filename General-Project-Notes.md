@@ -14,7 +14,7 @@ Block prefixes will handle up to 701 blocks nested or down after that the getAlp
 **XML and Adding Blocks (7/15/15)**   
   We are using the xml to put blocks from the toolbox to the workspace since the toolbox is very nested into the workspace and you cannot add blocks from the toolbox to the workspace without a mouse click. This way we can put blocks via the keyboard instead.
 
-**<p> tags (7/16/15)**   
+**\<p\>tags (7/16/15)**   
   Each p tag in the right-hand comment box has an id equal to the id of the corresponding block. These are assigned in tree_view.js displayComments().
 
 **Hiding Flyout (7/16/15)**   
