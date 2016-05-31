@@ -51,4 +51,7 @@ note: Spacebar is now used to open and close the menu.
 **Navigating and Adding Top Blocks (5/12/16)**
 * When added, the top blocks now move below the last top block using function moveToBottom() in menu_nav.js.   
 * When statement blocks are added, they are automatically connected together using function connectToLastBlock() in menu_nav.js.
-* In order to make the above functions work, a new variable named Blockly.Accessibility.MenuNav.containersArr was created to also be used in navigation.js*
+* In order to make the above functions work, a new variable named Blockly.Accessibility.MenuNav.containersArr was created. It holds all outer container blocks on the workspace (including: if, while, procedures etc.)
+
+**Procedures have a different child connection type (5/31/16)**   
+* Procedures' child connection is called "STACK" instead of "DO" and in most cases will need to be handled separately.
