@@ -50,3 +50,10 @@ Note that Blockly.mainWorkspace can be used to call useful functions found in ..
 ## To check the compatibility of blocks use their connection then use .check_[0]
     if(toolboxChoices[i].outputConnection.check_[0] == this.storedConnection.check_[0])
     ex. Boolean == Boolean
+
+## Change Field Values
+  Blockly / Accessibility / in_block.js has functions to show the editor of various text fields. This code can be modified to get and set the values using:   
+ `this.selectionList[this.connectionsIndex].     ->      showEditor_();  setValue(value);  getValue();`   
+* Some fields may have different syntax for these methods so it may be helpful to check the .js file of the relevant field first.
+* Get and Set methods for accessing dropdown menus have already been created.
+   
