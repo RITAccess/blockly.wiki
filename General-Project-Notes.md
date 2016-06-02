@@ -48,6 +48,9 @@ note: Spacebar is now used to open and close the menu.
 **Updated to newest Blockly (11/3/15)**  
 * Block id's were removed so we added a function that adds the id's back on the blocks
 
+**Replaced Mutators / Notes on creating new blocks (2/5/16)**
+* Blocks are created in the "blocks" folder under the file corresponding to the toolbox menu they are in. Each new block must be translated into the various blockly supported languages in the generators folder. More information about the new mutators can be found on the Mutator replacement page of the wiki.
+
 **Navigating and Adding Top Blocks (5/12/16)**
 * When added, the top blocks now move below the last top block using function moveToBottom() in menu_nav.js.   
 * When statement blocks are added, they are automatically connected together using function connectToLastBlock() in menu_nav.js.
