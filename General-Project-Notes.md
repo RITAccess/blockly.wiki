@@ -58,3 +58,7 @@ note: Spacebar is now used to open and close the menu.
 
 **Procedures have a different child connection type (5/31/16)**   
 * Procedures' child connection is called "STACK" instead of "DO" and in most cases will need to be handled separately.
+
+**Highlighting the dropdown and new speech method (6/8/16)**   
+* Dropdown menu highlighting is now handled in in_block.js. It works by adding and removing the classes: `.goog-menuitem-checkbox` and `goog-option-selected` in the method `dropDownSetVal();` The options are navigated using `ddNavDown()` and `ddNavUP()`   
+* Speech has been updated to fix many of the issues including the second embedded block not reading and fields working incorrectly with firefox. The new method alters googles function `block.toString()`. The function originally returned all blocks connected to that block in one giant string which could be truncated with a length parameter. The new version called `changeString()` in speech.js takes no parameters and returns the string of immediate blocks `inputList[i].type != 3`.
