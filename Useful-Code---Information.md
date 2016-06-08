@@ -1,20 +1,20 @@
-# Read any string   
+### Read any string   
 `Blockly.Accessibility.Speech.Say("string to say");`
 
-# Get block and workspace information
+### Get block and workspace information
 To return the block SVG which displays all of the information about the block:   
 `   console.log(Blockly.selected);`   
    
-To access specific information to alter or reference:   
+### To access specific information to alter or reference:   
 `var test = Blockly.selected.type;`
    
-To get information about the workspace:   
+### To get information about the workspace:   
 `console.log(Blockly.mainWorkspace);`   
 Note that Blockly.mainWorkspace can be used to call useful functions found in ../core/workspace.js and ../core/workspace_svg.js
 
 
 
-# Get all blocks in the workspace
+### Get all blocks in the workspace
     //Check if the workspace is empty
     if (!xmlDoc || !xmlDoc.getElementsByTagName('BLOCK')) {
       console.log("nothings here");
@@ -23,26 +23,26 @@ Note that Blockly.mainWorkspace can be used to call useful functions found in ..
     //Add all xml blocks to blockArr 
     var blockArr = xmlDoc.getElementsByTagName('BLOCK');
 
-# Get tags based on other tagnames
+### Get tags based on other tagnames
     var commentArr = xmlDoc.getElementsByTagName('COMMENT');
-
-# Get the child tags of a block such as value, field, statement, and next
+### Get the child tags of a block such as value, field, statement, and next
     return blockArr[index].childNodes;  ex return:[field, value, value, value, statement, next]
   
-# Get attributes of your block such as the ID
+### Get attributes of your block such as the ID
     return blockArr[index].getAttribute('id');  ex return: 17  
 
-# Check for a blocks children depending on the direction
+### Check for a blocks children depending on the direction
     //The string comparison needs to be in all caps to check properly
     if(blockArr[index].childNodes[index2].nodeName == 'STATEMENT')
 
-## Connection Types
+### InputList Connection Types   
+This can be used to figure out what type of block is connected. 
     Input Type = 1    Connecting a block to the right of the current block
     Output Type = 2   Connecting a block to the left of the current block
     Next Type = 3     Connecting a block to the one below it below the current block 
     Previous Type = 4 Connecting to a block above the current block
 
-# Accessing Connections
+### Accessing Connections
     selectedNode = highlighted menu block
     Type 1 = selectedNode.outputConnection
     Type 2 = selectedNode.inputList[0].connection
@@ -50,11 +50,11 @@ Note that Blockly.mainWorkspace can be used to call useful functions found in ..
              this.safeConnect(newBlock.previousConnection);
     Type 4 = var newBlock = Blockly.Accessibility.menu_nav.flyoutToWorkspace();
              this.safeConnect(newBlock.nextConnection);
-# To check the compatibility of blocks use their connection then use .check_[0]
+### To check the compatibility of blocks use their connection then use .check_[0]
     if(toolboxChoices[i].outputConnection.check_[0] == this.storedConnection.check_[0])
     ex. Boolean == Boolean
 
-# Change Field Values
+### Change Field Values
   Blockly / Accessibility / in_block.js has functions to show the editor of various text fields. This code can be modified to get and set the values using:   
  `this.selectionList[this.connectionsIndex].     ->      showEditor_();  setValue(value);  getValue();`   
 * Some fields may have different syntax for these methods so it may be helpful to check the .js file of the relevant field first.
