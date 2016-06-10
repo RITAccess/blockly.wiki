@@ -24,4 +24,7 @@ Chart displaying which screenreader/browser combinations work with certain WAI-A
 Information about programming audio.
 
 [**W3 Standards for developing ARIA**](http://www.w3.org/TR/wai-aria-practices/#kbd_general_binding)  
-Information on all WAI-Aria attributes, how and when they should be used.
+Information on all WAI-Aria attributes, how and when they should be used.   
+   
+[**Aria "role = alert" browser support documentation**](https://www.paciellogroup.com/blog/2012/06/html5-accessibility-chops-aria-rolealert-browser-support/)   
+Explains how to implement the alert role for the screenreader in different browsers.
