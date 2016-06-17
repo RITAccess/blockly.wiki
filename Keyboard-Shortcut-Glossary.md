@@ -14,7 +14,7 @@ A     | traverse out to parent block
       | (in edit mode) go to previous connection
 S     | traverse down to next statement block
       | (in edit mode) go to next connection
-D     | traverse into container blocks
+D     | traverse into container blocks or blocks at the same level
       | (in edit mode) go to next connection
 F     | traverse forward into inline statements (e.g. [if [1] = [1]] this would select the 1 blocks)
 E     | enter edit mode where you can choose a connection
