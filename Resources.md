@@ -2,7 +2,7 @@
 Forum for everyone in the world who is working on Blockly. Blockly creator Neil Fraser even answers questions here!
 
 [**Color Oracle Colorblind Simulator**](http://colororacle.org/)   
-Free download for OSX and Windows, makes it east to simulate the 3 major color deficiencies.
+Free download for OSX and Windows, makes it east to simulate the 3 major color deficiencies on any webpage / window on your computer.
 
 [**Blockly Common Mistakes**] (https://developers.google.com/blockly/hacking/mistakes)  
 A "collection of mistakes we have made, or mistakes commonly made by others".
