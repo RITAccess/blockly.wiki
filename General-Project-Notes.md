@@ -69,6 +69,7 @@ note: Spacebar is now used to open and close the menu.
    
 **Generating comments in the comment box via n-ary search tree (7/25/16)**
 * Comments are now automatically generated when the user presses enter while the comment window is open via the generateTree function in prefixes.js. This function calls the recursive narySearchTree function which uses the n-ary search tree algorithm to traverse through the comments of each block and its children. N-ary search trees work by recursively calling the search tree function on `childNode[i]` and `childNode[i]'s` children until there are no more children and then i is increased within a for loop.   
+* n-ary had to be used instead of binary or ternary because each block has a different number of direct children.
 * The algorithm is simple but the implementation for the comments is a little complicated. The function takes 3 parameters: the _block_, _indent_ (a number: 2-first function call, 0-no indent, or 1-indent) and _bottom_ (the lowest level html element in the commentDiv) which the next item will be appended to.   
 * When indenting, the lowest level \<li\>is found in order to append the new indented \<ul\> with the new comment \<li\> to   
 * When not indenting the lowest level \<ul\> must be found to append the \<li\> to
