@@ -69,4 +69,9 @@ N-ary seach tree functions work by calling itself recursively for each childNode
 for(var i = 0; i < object.childNodes; i++){   
 narySearchTree(object.childNodes[i]);   
 } 
- }  
+ }   
+   
+### Getting and Setting Comment Text   
+`blockly.selected.comment.getText()`   
+`blockly.selected.comment.setText()`  
+note: getText() will throw an error if the block does not have a comment, to work around this, simply setText(" ") 
