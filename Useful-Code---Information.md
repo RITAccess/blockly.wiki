@@ -58,5 +58,15 @@ This can be used to figure out what type of block is connected.
   Blockly / Accessibility / in_block.js has functions to show the editor of various text fields. This code can be modified to get and set the values using:   
  `this.selectionList[this.connectionsIndex].     ->      showEditor_();  setValue(value);  getValue();`   
 * Some fields may have different syntax for these methods so it may be helpful to check the .js file of the relevant field first.
-* Get and Set methods for accessing dropdown menus have already been created.
+* Get and Set methods for accessing dropdown menus have already been created.   
+
+### Generating Comment Tree with Nary Search Tree   
+   Blockly / Accessibility / prefixes.js has a function called `generateTree()` called when the 'C' key is pressed.   
+* N-ary seach tree functions work by calling itself recursively for each childNode[i] and its childNode[i] until there are no more childNodes and then i is incremented and the process repeats itself. Here is an example of a basic N-ary search tree.   
+` function narySearchTree(object){`   
+    `//do something to object (like get comments)`   
+    `for(var i = 0; i < object.childNodes; i++){`   
+    `narySearchTree(object.childNodes[i]);`   
+`}`   
+`}`
    
