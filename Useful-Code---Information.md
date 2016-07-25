@@ -62,11 +62,11 @@ This can be used to figure out what type of block is connected.
 
 ### Generating Comment Tree with Nary Search Tree   
    Blockly / Accessibility / prefixes.js has a function called `generateTree()` called when the 'C' key is pressed.   
-* N-ary seach tree functions work by calling itself recursively for each childNode[i] and its childNode[i] until there are no more childNodes and then i is incremented and the process repeats itself. Here is an example of a basic N-ary search tree.   
-` function narySearchTree(object){`   
-    `//do something to object (like get comments)`   
-    `for(var i = 0; i < object.childNodes; i++){`   
-    `narySearchTree(object.childNodes[i]);`   
-`}`   
-`}`
+N-ary seach tree functions work by calling itself recursively for each childNode[i] and its childNode[i] until there are no more childNodes and then i is incremented and the process repeats itself. Here is an example of a basic N-ary search tree.   
    
+  function narySearchTree(object){   
+ //do something to object (like get comments)   
+for(var i = 0; i < object.childNodes; i++){   
+narySearchTree(object.childNodes[i]);   
+} 
+ }  
