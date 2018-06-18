@@ -28,7 +28,8 @@ Alt Shift D| toggle disable ("commenting out" blocks)
 Alt Shift H| navigate to help page for selected block  
 Alt Shift I| toggle inline    
 Ctrl Y| redo  
-Ctrl Z| undo  
+Ctrl Z| undo
+Ctrl C| close comment block  
 Ctrl/Cmd C| copy
 Ctrl/Cmd V| paste
 Delete| delete a block  
