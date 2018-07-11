@@ -17,7 +17,7 @@
 ## /core
 * block.js - The class resembling one block.
 * block_svg.js - Methods for graphically rendering a block as SVG. Handles snap to grid.
-* blockly.js - Core JavaScript library for Blockly.
+* blockly.js - Core JavaScript library for Blockly, defines value types of blocks.
 * blocks.js - Flexible templating system for defining blocks.
 * bubble.js - Object representing a UI bubble.
 * comment.js - Object representing a code comment.
