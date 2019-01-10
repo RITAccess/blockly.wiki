@@ -1,4 +1,4 @@
-## UpdatingAccessible Blockly with the newest version of Blockly (This is a major update)
+## Updating Accessibleblockly with the newest version of Blockly (This is a major update)
 
 Depending on the magnitude and type of changes made in the Blockly Library, updating might require more efforts than simply pulling down the latest version of the Blockly Library as is the case with this current update.
 
