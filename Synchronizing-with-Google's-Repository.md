@@ -1,4 +1,4 @@
-# Synchronizing this repository with the Google’s repository (upstream).
+## Synchronizing this repository with the Google’s repository (upstream).
 
 Note: Before the first synchronization, the directory was restructured to match that of Google’s repository by removing the closure-library folder from our repository.
 
