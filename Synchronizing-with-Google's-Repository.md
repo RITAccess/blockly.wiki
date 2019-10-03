@@ -1,9 +1,14 @@
 # Synchronizing this repository with the Google’s repository (upstream).
+
 Note: Before the first synchronization, the directory was restructured to match that of Google’s repository by removing the closure-library folder from our repository.
+
 In order to stay up to date with Google’s repository, we should synchronize at least once a month, provided there are new commits from upstream.
+
 Synchronization should be done locally to make sure everything works fine before pushing to GitHub.
 First, set-up your local repository to pull changes from Google’s repository (upstream)
+
 `git remote add upstream https://github.com/google/blockly.git`
+
 From your local repository, fetch updates from the newly configured upstream
 Merge your local branch with upstream/master
 Resolve any conflicts that my result.
