@@ -20,7 +20,9 @@ The above steps should work normally. However, if there are a lot of updates you
 ## Alternative method
 In that case, the easiest way is to reset the local repository to the upstream version. Before doing this, you should copy all accessibleblockly folders (**./accessibleblockly** and **./accessiblilitydocuments**). Also copy accessibleblocky  changes in _blockly_uncompressed.js,_ code for mutator blocks in _blocks/logic.js_, _blocks/procedures.js_ and _core/variables.js_, _core/block.js_ . All accessibleblockly code in these files are preceded by the comment _> //>>> accessibleblockly_.
 Then reset your local branch to upstream/master
+
 `git fetch upstream`
+
 `git reset --hard upstream/master`
 
 After resetting to upstream. Add back all accessibleblockly folders and code in their respective locations.
